@@ -9,7 +9,8 @@ In this implementation we have 3 classes and 2 interfaces. The class *WeatherSta
 # How this design achieves loose coupling and supports the addition of new observers?
 This image from *Wikipedia* expresses very well how can we understand cohesion and coupling:
 
-<img width="604" height="526" alt="image" src="https://github.com/user-attachments/assets/386799f1-ede4-4fbe-92d3-1468227bdefe" />
+<img width="611" height="525" alt="coupling_cohesion" src="https://github.com/user-attachments/assets/cce5e905-1a08-413c-92f9-39db76a6a108" />
+
 
 The b) image expresses how our implementation would have been without interfaces, a set of connections between both subscribers and the publisher.
 What the a) image shows us is how the introduction of two interfaces, one for publishers and another one for subscribers, lead us to a more structured architecture where coupling is low and cohesion high. 
